@@ -11,13 +11,16 @@
 | `updated_at`      | datetime  | not null                  |
 
 ## `Servers`
-| column name  | data type | details               |
-| ------------ | --------- | --------------------- |
-| `id`         | integer   | not null, primary key |
-| `name`       | string    | not null              |
-| `img_url`    | string    | not null              |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
+| column name  | data type | details                        |
+| ------------ | --------- | ------------------------------ |
+| `id`         | integer   | not null, primary key          |
+| `name`       | string    | not null                       |
+| `img_url`    | string    | not null                       |
+| `owner_id`   | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+- `owner_id` references `users`
 
 ## `Channels`
 | column name  | data type | details                        |
