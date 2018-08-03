@@ -28,10 +28,12 @@
 | `id`         | integer   | not null, primary key          |
 | `name`       | string    | not null                       |
 | `server_id`  | integer   | not null, indexed, foreign key |
+| `type`       | integer   | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 - `server_id` references `servers`
+- `type`: `0 = text`, `1 = voice`
 
 ## `Messages`
 | column name  | data type | details                        |
