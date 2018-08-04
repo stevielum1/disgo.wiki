@@ -33,12 +33,14 @@
       1: {
         id: 1,
         name: "name1",
-        server_id: 2
+        server_id: 2,
+        type: 0
       },
       2: {
         id: 2,
         name: "name2",
-        server_id: 1
+        server_id: 1,
+        type: 1
       }
     },
     messages: {
