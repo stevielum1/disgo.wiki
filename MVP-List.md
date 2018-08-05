@@ -1,5 +1,7 @@
 # **MVP List**
 
+Disgo, a clone of Discord, is a communications application aimed at gamers. Users can create servers, join servers, chat with others within text channels in a server, and send direct messages to other users.
+
 ### 1. Hosting on Heroku
 
 ### 2. New account creation, login, and guest/demo login
