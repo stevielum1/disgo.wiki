@@ -1,4 +1,4 @@
-## Frontend Routes
+# **Frontend Routes**
 
 Component hierarchy:
 - `Root`
