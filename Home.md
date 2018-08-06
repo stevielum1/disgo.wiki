@@ -2,7 +2,7 @@ Welcome to the disgo wiki!
 
 # Disgo Proposal
 
-[Disgo Heroku]() (doesn't exist not yet)
+[Disgo Heroku]() (doesn't exist yet)
 
 - [MVP List](https://github.com/stevielum1/disgo/wiki/MVP-List)
 - [Schema](https://github.com/stevielum1/disgo/wiki/Schema)
