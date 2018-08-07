@@ -85,7 +85,7 @@
     sessionErrors: ["Incorrect login credentials"]
   },
   session: {
-    currentUser: 1
+    id: 1
   }
 }
 ```
