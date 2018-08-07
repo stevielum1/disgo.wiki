@@ -57,8 +57,8 @@
       2: {
         id: 2,
         content: "content2",
-        author_id: 2,
-        channel_id: 1,
+        authorId: 2,
+        channelId: 1,
         createdAt: 2018-08-07 22:17:21.264413,
         updatedAt: 2018-08-07 22:17:21.264413
       }
@@ -66,13 +66,13 @@
     serverMemberships: {
       1: {
         id: 1,
-        user_id: 1,
-        server_id: 2
+        userId: 1,
+        serverId: 2
       },
       2: {
         id: 2,
-        user_id: 2,
-        server_id: 2
+        userId: 2,
+        serverId: 2
       }
     }
   },
