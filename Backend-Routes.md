@@ -19,16 +19,15 @@
 - `DELETE /api/servers/:id` - delete a server
 
 #### `channels`
-- `GET /api/servers/:id/channels` - return channels from a specific server
 - `POST /api/channels` - create a channel
 - `PATCH /api/channels/:id` - edit a channel
 - `DELETE /api/channels/:id` - delete a channel
 
 #### `messages`
-- `GET /api/channels/:id/messages` - return messages from a specific channel
 - `POST /api/messages` - create a message
 - `PATCH /api/messages/:id` - edit a message
 - `DELETE /api/messages/:id` - delete a message
 
-#### `usersServers`
-- `GET /api/servers/:id` - return members of the specific server
+#### `serverMemberships`
+- `POST /api/memberships/:id` - add currentUser to a specific server
+- `DELETE /api/membership/:id` - delete currentUser from a specific server 
