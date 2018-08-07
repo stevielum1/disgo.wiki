@@ -18,14 +18,15 @@ Disgo, a clone of Discord, is a communications application aimed at gamers. User
 ### 4. Channels within servers (2 days)
 - Servers can contain multiple text channels
 - Newly created servers will have a default `#general` text channel
-- Server members can create and edit the name of text channels
+- Server owners can create, edit and delete text channels
 
 ### 5. Live Chat (2 days)
 - Server members can chat with each other via text channels
+- Server members can edit and delete their messages
 - Text channels will have separate message logs
 - Users will only see the messages of their active text channel
 
 ### 6. Direct Messaging via private servers (1 day)
-- Users can message other users directly
+- Users can live chat with other users through direct messaging
 
 ### 7. A production README (0.5 days)
