@@ -7,12 +7,14 @@
       1: {
         id: 1,
         username: "username1",
+        salt: "5160",
         email: "email1@email.com",
         imgUrl: "img_url1"
       },
       2: {
         id: 2,
         username: "username2",
+        salt: "1521",
         email: "email2@email.com",
         imgUrl: "img_url2"
       }
