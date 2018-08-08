@@ -20,7 +20,7 @@
 | column name  | data type | details                        |
 | ------------ | --------- | ------------------------------ |
 | `id`         | integer   | not null, primary key          |
-| `name`       | string    | not null                       |
+| `name`       | string    | not null, indexed, unique      |
 | `img_url`    | string    | not null                       |
 | `owner_id`   | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
