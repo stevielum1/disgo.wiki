@@ -9,3 +9,7 @@ Welcome to the disgo wiki!
 - [Frontend Routes](https://github.com/stevielum1/disgo/wiki/Frontend-Routes)
 - [Backend Routes](https://github.com/stevielum1/disgo/wiki/Backend-Routes)
 - [Sample State](https://github.com/stevielum1/disgo/wiki/Sample-State)
+
+Change Log:
+- Add `salt` column to `Users` table (8/7/18)
+- Change `name` column in `Servers` table to be indexed and unique (8/8/18)
