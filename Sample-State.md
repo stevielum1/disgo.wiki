@@ -86,7 +86,8 @@
     serverErrors: ["Server name cannot be blank"],
     channelErrors: ["Channel name cannot be blank"],
     messageErrors: ["Message content cannot be blank"],
-    sessionErrors: ["Incorrect login credentials"]
+    sessionErrors: ["Incorrect login credentials"],
+    membershipErrors: ["You are already in this server"]
   },
   session: {
     id: 1
