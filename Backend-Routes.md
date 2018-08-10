@@ -30,4 +30,3 @@
 
 #### `serverMemberships`
 - `POST /api/memberships/:id` - add currentUser to a specific server
-- `DELETE /api/membership/:id` - delete currentUser from a specific server 
