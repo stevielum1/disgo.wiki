@@ -79,7 +79,8 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    modal: "createServer"
   },
   errors: {
     userErrors: ["Email is already taken"],
