@@ -13,4 +13,5 @@ Welcome to the disgo wiki!
 Change Log:
 - Add `salt` column to `Users` table (8/7/18)
 - Change `name` column in `Servers` table to be indexed and unique (8/8/18)
+- Add `modal` to ui slice of state (8/9/18)
 - Add membershipErrors to sample state (8/10/18)
