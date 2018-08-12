@@ -38,13 +38,15 @@
         id: 1,
         name: "name1",
         serverId: 1,
-        type: "TEXT"
+        type: "TEXT",
+        destructible: false
       },
       2: {
         id: 2,
         name: "name2",
         serverId: 1,
-        type: "TEXT"
+        type: "TEXT",
+        destructible: true
       }
     },
     messages: {
