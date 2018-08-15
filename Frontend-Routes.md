@@ -27,5 +27,12 @@ Routes defined in `App`:
   - `MessageIndex`
     - `MessageIndexItem`
   - `MessageForm`
-  - `ServerMemberIndex`
-    - `ServerMemberIndexItem`
+  - `MembershipIndex`
+    - `MembershipIndexItem`
+- `/home/:serverId/:channelId`
+  - `Header`
+  - `Search`
+  - `MessageIndex`
+    - `MessageIndexItem`
+  - `MembershipIndex`
+    - `MembershipIndexItem`
