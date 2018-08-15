@@ -16,3 +16,4 @@ Change Log:
 - Add `modal` to `ui` slice of state (8/9/18)
 - Add membershipErrors to sample state (8/10/18)
 - Add `destructible` to `Channels` table and `channels` slice of state (8/11/18)
+- Add `home` route to Frontend routes (8/13/18)
