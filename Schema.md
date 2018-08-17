@@ -67,3 +67,13 @@
 - `user_id` references `users`
 - `server_id` references `servers`
 - index on `[:user_id, :server_id], unique: true`
+
+## `Sessions`
+| column_name  | data type | details                        |
+| ------------ | --------- | ------------------------------ |
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+- `user_id` references `users`
